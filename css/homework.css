@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+.container {
+  max-width: 1109px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+
+/* SITE-HEADER-START */
+
+.site-header {
+  padding-top: 61px;
+  padding-bottom: 61px;
+}
+
+.site-header-logo-link {
+  display: flex;
+}
+
+.site-header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header-nav-list {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.site-header-nav-link {
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 95%;
+  color: #292830;
+}
+
+.site-header-btn {
+  padding-left: 18px;
+  padding-right: 17px;
+  padding-top: 15px;
+  padding-bottom: 16px;
+  border: 2px solid #ff7235;
+  background-color: white;
+  color: #ff7235;
+  border-radius: 8px;
+}
